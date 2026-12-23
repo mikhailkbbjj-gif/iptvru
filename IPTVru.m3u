@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
+U#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
 #PLAYLIST:IPTVru
 
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные" ,1 канал HD
@@ -507,3 +507,5 @@ https://pub0301.101.ru:8443/stream/air/mp3/256/102
 EXTINF:-1 tvg-id="russky-bestseller" tvg-name="Русский Бестселлер" group-title="Фильмовые", Русский Бестселлер
 #EXTGRP:Фильмовые
 http://31.148.48.15:80/Russkiy_Bestseller/index.m3u8?token=test
+#EXTINF:-1 tvg-logo="https://toplogos.ru/images/thumbs/preview-logo-bridge-hits.png" group-title="Радио" radio="true",Русское радио
+http://31.148.48.15/Bridge_TV_Dance/index.m3u8
